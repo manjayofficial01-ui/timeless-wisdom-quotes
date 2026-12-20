@@ -1,78 +1,136 @@
-# Dose of Quotes
+# Timeless Wisdom Quotes
 
-One quote, tuned to your mood — **twice**:
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Web App](https://img.shields.io/badge/web-live-brightgreen.svg)](https://timeless-wisdom-quotes.vercel.app)
 
-1. **Anna App** (anna.partners) — AI-curated: your mood, the local moment, your
-   quiet history, and a rotating interpretive lens. Includes translation into
-   any language, AI writer portraits, and atmospheric backgrounds.
-2. **Chrome extension** — the same experience, fully **offline**: a curated
-   public-domain deck tagged by mood and time of day. No accounts, no feeds,
-   no tracking, no API keys.
+🇳🇵 Made in Nepal by ViboCoder — Manjay Dongol
 
-Both share one design language: display serif, centered quotes with true
-hanging quotation marks, a strict alignment axis, warm-paper / deep-ink
-themes, and WCAG AA contrast.
+- **Author / VibeCoder:** Manjay Dongol
+- **Country:** Nepal 🇳🇵
+- **GitHub Profile:** <https://github.com/manjayofficial01-ui>
+- **Web App:** <https://timeless-wisdom-quotes.vercel.app>
+- **Repository:** <https://github.com/manjayofficial01-ui/dose-of-quotes>
 
-## Chrome extension
+Timeless Wisdom Quotes is a quiet home for verified wisdom. Open it and one thought is already waiting — no onboarding, no feed, no streak, and no pressure to keep scrolling. The web app keeps history, favorites, translation cache, and preferences on the device; the Chrome extension stays fully offline; and the Anna App adds AI curation plus translation through Anna's built-in AI.
 
+## Features
+
+- One verified quotation at a time, with a permanent canonical ID and no repeats in normal discovery.
+- Favorites library with search, filters, sorting, notes, and export.
+- Translation into 33 languages plus free-text languages, with a remembered default and per-quotation cache.
+- Original editorial artwork with meaningful image pairing and graceful typographic fallback.
+- Local-first privacy: guest identity, history, favorites, notes, and preferences live in IndexedDB.
+- Light, dark, and automatic themes; three text sizes; image-free mode; reduced motion.
+- Local editorial dashboard with workflow stages, publication gates, duplicate detection, and representation reports.
+- Chrome extension: offline mood-aware quotes, saved quotes, and a floating window.
+- Anna App: mood-aware AI curation, translation, writer portraits, atmospheric backgrounds, and durable APS storage.
+
+## Screenshots
+
+![Timeless Wisdom Quotes discovery view](docs/screenshots/01-discover-desktop.png)
+![Timeless Wisdom Quotes mobile discovery](docs/screenshots/02-discover-mobile.png)
+![Timeless Wisdom Quotes dark theme](docs/screenshots/03-dark-theme.png)
+![Timeless Wisdom Quotes favorites](docs/screenshots/04-favorites.png)
+![Timeless Wisdom Quotes editorial dashboard](docs/screenshots/05-editorial-dashboard.png)
+
+## Installation
+
+### Web
+
+Open the hosted app at <https://timeless-wisdom-quotes.vercel.app>. No install, account, or API key is required.
+
+### Chrome extension
+
+1. Download or clone this repository.
+2. Open `chrome://extensions` and enable **Developer mode**.
+3. Choose **Load unpacked** and select the `chrome-extension/` folder.
+4. Pin **Timeless Wisdom Quotes** and click the toolbar icon.
+
+The extension is MV3, uses only the `storage` permission, and works offline.
+
+### Anna App
+
+Open Anna, search for **Timeless Wisdom Quotes**, and launch the app. Core curation and translation use Anna's built-in AI; no personal API key is needed.
+
+### From source
+
+```bash
+git clone https://github.com/manjayofficial01-ui/dose-of-quotes.git
+cd dose-of-quotes
+cd stillwise
+npm install
+npm run dev
 ```
-chrome-extension/
-├── manifest.json   (MV3 — storage permission only)
-├── popup.html/.css/.js
-├── quotes.js       (curated deck + moods + lenses)
-└── icons/          (16 / 48 / 128)
+
+Then open <http://127.0.0.1:4173>. The production build is generated with `npm run build`.
+
+## Usage
+
+1. Open the app and read the quotation already on screen.
+2. Use **Translate**, **Copy**, **Share**, or **Save** — the reading screen has only those four actions.
+3. Press **Next wisdom** or the right arrow for a previously unseen quotation.
+4. Open **Favorites** to revisit saved thoughts, search them, add notes, or export the library.
+5. Use **Settings** for theme, text size, image-free reading, reduced motion, preferred themes, data export, and erasure.
+
+## Build from source
+
+```bash
+cd stillwise
+npm install
+npm run typecheck
+npm test
+npm run build
 ```
 
-**Install (unpacked):**
-1. Download or clone this repo.
-2. Open `chrome://extensions`, enable **Developer mode**.
-3. **Load unpacked** → select the `chrome-extension/` folder.
-4. Pin **Dose of Quotes** to the toolbar and click it.
+Anna App validation:
 
-What it does: tap your moods (multi-select) or type them in your own words →
-one beautifully typeset quote from the curated canon, matched to your mood and
-the time of day. ♥ saves quotes (kept in `chrome.storage.local`, on this
-device). The deck remembers recent doses to avoid repeats.
-
-**Not included by design:** translation and AI portraits need an AI model;
-the extension stays fully offline, so those live in the Anna app only.
-
-## Anna App (anna.partners)
-
-```
-dose-of-quotes/
-├── manifest.json   (schema 4 — bundle-only UI app)
-├── app.json        (store listing)
-├── bundle/         (static SPA: index.html · app.js · style.css · icon.svg · logo.png)
-└── fixtures/       (mock LLM replies for `anna-app dev --mock-llm`)
-```
-
-Runs on **Anna's built-in AI** — no API keys anywhere. Every dose is chosen
-from your moods, the local moment (time of day, weekday, timezone), your quiet
-history, and one rotating lens (stoic · poetic · scientific · humorous ·
-spiritual · literary · minimalist · rebel).
-
-Features beyond the extension: translation into **any language** (34 built-in,
-plus free-text), AI-generated writer portraits, atmospheric backgrounds,
-durable cross-device state (APS app-scope storage).
-
-Dev loop:
 ```bash
 cd dose-of-quotes
 anna-app validate --strict
-anna-app dev --mock-llm fixtures/replies.jsonl   # offline, deterministic
-anna-app dev --storage aps                        # real AI + durable storage
+anna-app dev --mock-llm fixtures/replies.jsonl
 ```
+
+## Project structure
+
+```text
+.
+├── stillwise/                 # React + TypeScript + Vite web app
+├── chrome-extension/           # MV3 offline popup and floating window
+├── dose-of-quotes/             # Anna App bundle and store metadata
+├── docs/
+│   ├── stillwise/              # Blueprint research and gap analysis
+│   ├── screenshots/            # App-only repository screenshots
+│   └── icon-concepts/          # New Timeless Wisdom Quotes icon assets
+├── LICENSE                     # MIT attribution
+└── README.md
+```
+
+## Tests
+
+```bash
+cd stillwise
+npm run typecheck
+npm test
+npm run build
+npm run test:e2e
+```
+
+Current web results: strict typecheck passed, 15 unit tests passed, production build passed, and 9 Playwright e2e tests passed, including translation persistence, accessibility, and responsive checks.
+
+Anna App validation passes with `anna-app validate --strict`. The Chrome extension is verified by loading the unpacked folder in Chrome.
+
+## Privacy
+
+The web app is local-first. Guest identity, history, favorites, notes, translation cache, and preferences are stored in IndexedDB on the device. Translation calls go to the configured translation provider only when a user explicitly requests a translation; the original quotation and its verified attribution remain unchanged. No reading history is sold or shared.
+
+The Chrome extension saves quotes and history locally with `chrome.storage.local` and makes no network requests. The Anna App uses APS storage with explicit app scope and Anna's built-in AI for optional curation and translation.
 
 ## Documentation
 
-Product docs live in [`docs/product/`](docs/product/) — concept, sketch,
-validation evidence (with production screenshots), roadmap.
+- [Stillwise blueprint research and gap analysis](docs/stillwise/RESEARCH_AND_GAP_ANALYSIS.md)
+- [Web app setup and maintenance](stillwise/README.md)
+- [Icon concepts](docs/icon-concepts/)
 
-## Status
+## License
 
-- Anna app: **v0.3.5** — submitted for review (publishes on approval); installed privately in the dashboard
-- Chrome extension: **v1.2.0** — load unpacked
-  - 1.2.0: no-repeat ledger (400 seen quotes, auto-migrated), deck expanded to 69 curated lines
-  - 1.1.0: floating window with remembered size/position
-  - 1.0.0: initial release
+[MIT](LICENSE) © 2026 Manjay Dongol (ViboCoder), Nepal 🇳🇵

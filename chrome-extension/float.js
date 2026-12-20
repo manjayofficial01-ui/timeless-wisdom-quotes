@@ -1,4 +1,4 @@
-// Dose of Quotes — floating window behavior.
+// Timeless Wisdom Quotes — floating window behavior.
 // Remembers the floating window's size and position across sessions.
 // Runs after popup.js in float.html; harmless when chrome.windows is absent.
 

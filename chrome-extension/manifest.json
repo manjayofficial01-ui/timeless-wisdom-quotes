@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Dose of Quotes",
-  "version": "1.2.0",
-  "description": "One quote, tuned to your mood — pick a mood, get a beautifully typeset line. No accounts, no feeds, no tracking.",
+  "name": "Timeless Wisdom Quotes",
+  "version": "2.0.0",
+  "description": "One verified thought at a time. Pick a mood and get a beautifully typeset quote — fully offline, with no accounts, feeds, or tracking.",
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Dose of Quotes",
+    "default_title": "Timeless Wisdom Quotes",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",

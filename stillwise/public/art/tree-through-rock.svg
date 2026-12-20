@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+  
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.20  0 0 0 0 0.18  0 0 0 0.05 0" />
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#28332E" stop-opacity="0" />
+      <stop offset="100%" stop-color="#28332E" stop-opacity="0.10" />
+    </radialGradient>
+    
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F9F6EF" />
+    <stop offset="100%" stop-color="#EEE9DD" />
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#F5E7CB" stop-opacity="0.9" />
+    <stop offset="100%" stop-color="#F5E7CB" stop-opacity="0" />
+  </radialGradient>
+  </defs>
+  
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <circle cx="820" cy="300" r="210" fill="url(#glow)" />
+  <path d="M 0 720 C 240 700, 520 712, 800 706 C 1080 700, 1340 712, 1600 702 L 1600 900 L 0 900 Z" fill="#C3D3C4" />
+  <path d="M 520 720 C 500 640, 560 570, 640 560 C 720 550, 770 610, 760 720 Z" fill="#B9B4A8" />
+  <path d="M 840 720 C 850 630, 920 566, 1010 574 C 1090 580, 1120 650, 1100 720 Z" fill="#8E8A7E" opacity="0.85" />
+  <path d="M 796 720 C 792 600, 800 500, 806 400" fill="none" stroke="#33493D" stroke-width="13" stroke-linecap="round" />
+  <path d="M 803 520 C 770 470, 742 440, 706 420" fill="none" stroke="#33493D" stroke-width="7" stroke-linecap="round" />
+  <path d="M 805 470 C 838 430, 866 404, 900 388" fill="none" stroke="#33493D" stroke-width="6" stroke-linecap="round" />
+  <g fill="#496653">
+    <circle cx="806" cy="340" r="86" opacity="0.92" />
+    <circle cx="706" cy="404" r="56" opacity="0.88" />
+    <circle cx="904" cy="372" r="60" opacity="0.9" />
+    <circle cx="812" cy="262" r="58" opacity="0.85" />
+  </g>
+  <g fill="#DCE6DA" opacity="0.55">
+    <circle cx="780" cy="320" r="34" />
+    <circle cx="880" cy="350" r="28" />
+  </g>
+  <path d="M 0 760 C 300 742, 700 756, 1600 740 L 1600 900 L 0 900 Z" fill="#496653" opacity="0.9" />
+  
+  <rect width="1600" height="900" fill="url(#vignette)" />
+  <rect width="1600" height="900" filter="url(#grain)" />
+</svg>

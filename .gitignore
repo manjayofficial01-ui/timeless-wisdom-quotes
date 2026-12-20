@@ -2,10 +2,17 @@
 .DS_Store
 Thumbs.db
 
-# local artifacts
-*.log
+# dependencies, build output, and logs
 node_modules/
-icon.png
+dist/
+build/
+*.log
+
+# local secrets and internal workspace state
+.env
+.env.local
+.workbuddy-ai/
+.perch/
 
 # Anna CLI local state (never commit credentials or CLI internals)
 .anna/
@@ -14,3 +21,9 @@ icon.png
 # dev render-test staging (never ship)
 dose-of-quotes/bundle/tmp-preview/
 dose-of-quotes/bundle/tmp-*.html
+
+# web app test artifacts and local build cache
+stillwise/test-results/
+stillwise/playwright-report/
+stillwise/tsconfig.tsbuildinfo
+stillwise/.tmp-visual.mjs

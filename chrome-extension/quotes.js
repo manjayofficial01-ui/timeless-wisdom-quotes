@@ -1,4 +1,4 @@
-// Dose of Quotes — shared data (moods, lenses, curated deck).
+// Timeless Wisdom Quotes — shared data (moods, lenses, curated deck).
 // Plain script: exposes window.DOQ for popup.js.
 
 (function () {

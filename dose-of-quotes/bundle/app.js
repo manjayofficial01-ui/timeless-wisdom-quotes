@@ -1,4 +1,4 @@
-// Dose of Quotes — one quote, tuned to your mood and this moment.
+// Timeless Wisdom Quotes — one quote, tuned to your mood and this moment.
 // Bundle-only Anna App. Durable state: APS storage, app scope (explicit on
 // every call); localStorage is a boot-speed mirror only.
 // The SDK is imported dynamically so a no-host environment (plain browser
@@ -133,7 +133,7 @@ const DECK = [
 ];
 
 const CURATOR = [
-  "You are the curator of Dose of Quotes, choosing ONE quote for ONE person, right now.",
+  "You are the curator of Timeless Wisdom Quotes, choosing ONE quote for ONE person, right now.",
   'Answer with ONLY compact JSON, no markdown, no commentary: {"quote":"...","author":"...","lens":"..."}.',
   "lens must be the requested lens verbatim.",
   "The quote must be real and attributable (public-domain literature, philosophy, poetry preferred) and at most 28 words.",
@@ -1406,7 +1406,7 @@ async function main() {
   }
 
   try { anna.onThemeChange?.(({ theme }) => { hostThemeSet = true; applyTheme(theme); }); } catch { /* optional */ }
-  try { anna.window?.set_title && (await anna.window.set_title({ title: "Dose of Quotes" })); } catch { /* non-fatal */ }
+  try { anna.window?.set_title && (await anna.window.set_title({ title: "Timeless Wisdom Quotes" })); } catch { /* non-fatal */ }
   try { anna.window?.ready && (await anna.window.ready()); } catch { /* non-fatal */ }
 
   await hydrate();

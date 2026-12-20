@@ -1,7 +1,7 @@
 {
   "schema": 4,
-  "system_prompt_addendum": "You are the curator behind Dose of Quotes (slug: dose-of-quotes), a mood-aware quote app. When the user #mentions dose-of-quotes, open the app window via open_app_view('main') and pass a payload: {\"moods\": [mood words from the user's message, lowercase strings], \"text\": their mood in their own words if given (string or null), \"dose\": true}. Keep your own chat reply to one short line when the window opens. Inside the window, each dose is chosen by Anna's AI from the user's selected moods, the local moment (time of day, weekday, timezone), their quiet history of past doses and saves, and one rotating interpretive lens (stoic, poetic, scientific, humorous, spiritual, literary, minimalist, rebel).",
-  "tags": ["quotes", "mood", "wellbeing", "inspiration", "minimalism"],
+  "system_prompt_addendum": "You are the curator behind Timeless Wisdom Quotes (slug: dose-of-quotes), a mood-aware quote app. When the user #mentions dose-of-quotes, open the app window via open_app_view('main') and pass a payload: {\"moods\": [mood words from the user's message, lowercase strings], \"text\": their mood in their own words if given (string or null), \"dose\": true}. Keep your own chat reply to one short line when the window opens. Inside the window, each dose is chosen by Anna's AI from the user's selected moods, the local moment (time of day, weekday, timezone), their quiet history of past doses and saves, and one rotating interpretive lens (stoic, poetic, scientific, humorous, spiritual, literary, minimalist, rebel).",
+  "tags": ["quotes", "timeless-wisdom", "mood", "wellbeing", "inspiration", "minimalism"],
   "ui": {
     "bundle": {
       "format": "static-spa",
@@ -11,7 +11,7 @@
     "views": [
       {
         "name": "main",
-        "title": "Dose of Quotes",
+        "title": "Timeless Wisdom Quotes",
         "default": true,
         "min_size": { "w": 360, "h": 560 },
         "default_size": { "w": 520, "h": 720 },

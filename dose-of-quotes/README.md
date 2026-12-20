@@ -1,4 +1,4 @@
-# Dose of Quotes (Anna App)
+# Timeless Wisdom Quotes (Anna App)
 
 One quote, tuned to your mood and this moment. Choose your moods (or type them
 in your own words) → Anna's AI curates **one** quote using your mood, the local

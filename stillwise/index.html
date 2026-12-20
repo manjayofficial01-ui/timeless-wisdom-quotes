@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FCFBF8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="Timeless Wisdom Quotes — one thought at a time. A quiet place to discover verified quotations from across human history."
+    />
+    <title>Timeless Wisdom Quotes — One thought at a time.</title>
+    <script>
+      // Apply the saved appearance before first paint to avoid a flash.
+      try {
+        var raw = localStorage.getItem('stillwise:boot');
+        var boot = raw ? JSON.parse(raw) : {};
+        var mode = boot.appearance || 'auto';
+        var dark = mode === 'dark' || (mode === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.documentElement.dataset.textSize = boot.textSize || 'default';
+        document.documentElement.dataset.motion = boot.reduceMotion ? 'reduce' : 'system';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

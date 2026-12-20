@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.workbuddy-ai
+.perch
+test-results
+playwright-report
+.env
+.env.local

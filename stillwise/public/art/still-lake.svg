@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+  
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.20  0 0 0 0 0.18  0 0 0 0.05 0" />
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#28332E" stop-opacity="0" />
+      <stop offset="100%" stop-color="#28332E" stop-opacity="0.10" />
+    </radialGradient>
+    
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#EFF3EE" />
+    <stop offset="100%" stop-color="#F6F2E8" />
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#F3E6CC" stop-opacity="0.9" />
+    <stop offset="100%" stop-color="#F3E6CC" stop-opacity="0" />
+  </radialGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#E3EAE3" />
+    <stop offset="100%" stop-color="#D2DDD3" />
+  </linearGradient>
+  </defs>
+  
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <circle cx="1180" cy="250" r="150" fill="url(#glow)" />
+  <path d="M 0 470 L 260 360 L 470 440 L 700 320 L 940 430 L 1180 340 L 1600 460 L 1600 520 L 0 520 Z" fill="#C3D3C4" opacity="0.75" />
+  <path d="M 0 500 L 200 430 L 420 490 L 660 420 L 900 500 L 1240 430 L 1600 500 L 1600 540 L 0 540 Z" fill="#9DB3A2" opacity="0.7" />
+  <rect x="0" y="520" width="1600" height="380" fill="url(#water)" />
+  <rect x="0" y="470" width="1600" height="120" fill="#FCFBF8" opacity="0.55" />
+  <g stroke="#FCFBF8" stroke-width="2" opacity="0.7">
+    <line x1="140" y1="600" x2="520" y2="600" />
+    <line x1="700" y1="640" x2="1180" y2="640" />
+    <line x1="360" y1="700" x2="760" y2="700" />
+    <line x1="980" y1="760" x2="1420" y2="760" />
+    <line x1="200" y1="820" x2="640" y2="820" />
+  </g>
+  <g stroke="#33493D" stroke-width="2" opacity="0.55" fill="none">
+    <path d="M 180 560 C 186 500, 196 460, 208 420" />
+    <path d="M 214 560 C 222 510, 236 470, 250 440" />
+    <path d="M 150 560 C 152 512, 158 470, 168 436" />
+  </g>
+  
+  <rect width="1600" height="900" fill="url(#vignette)" />
+  <rect width="1600" height="900" filter="url(#grain)" />
+</svg>

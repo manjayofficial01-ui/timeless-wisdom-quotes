@@ -1,4 +1,4 @@
-// Dose of Quotes — Chrome extension popup.
+// Timeless Wisdom Quotes — Chrome extension popup.
 // Fully offline: mood-aware curated deck, remembered history, saved quotes.
 // Storage: chrome.storage.local when available, localStorage otherwise.
 

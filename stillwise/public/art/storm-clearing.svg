@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+  
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.20  0 0 0 0 0.18  0 0 0 0.05 0" />
+    </filter>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#28332E" stop-opacity="0" />
+      <stop offset="100%" stop-color="#28332E" stop-opacity="0.10" />
+    </radialGradient>
+    
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#E9EEEA" />
+    <stop offset="100%" stop-color="#F7F3E9" />
+  </linearGradient>
+  <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F7EBD0" stop-opacity="0" />
+    <stop offset="50%" stop-color="#F7EBD0" stop-opacity="0.95" />
+    <stop offset="100%" stop-color="#F7EBD0" stop-opacity="0" />
+  </linearGradient>
+  </defs>
+  
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <g fill="#28332E" opacity="0.88">
+    <ellipse cx="300" cy="150" rx="520" ry="150" />
+    <ellipse cx="1000" cy="110" rx="560" ry="160" />
+    <ellipse cx="1480" cy="190" rx="360" ry="120" />
+  </g>
+  <g fill="#33493D" opacity="0.7">
+    <ellipse cx="620" cy="250" rx="420" ry="90" />
+    <ellipse cx="1240" cy="270" rx="380" ry="80" />
+  </g>
+  <rect x="0" y="300" width="1600" height="180" fill="url(#band)" />
+  <path d="M 0 640 C 300 600, 700 628, 1600 590 L 1600 900 L 0 900 Z" fill="#C3D3C4" />
+  <path d="M 0 900 L 0 728.7 C 100.0 728.7, 100.0 728.4, 200.0 728.4 C 300.0 728.4, 300.0 718.8, 400.0 718.8 C 500.0 718.8, 500.0 713.7, 600.0 713.7 C 700.0 713.7, 700.0 717.8, 800.0 717.8 C 900.0 717.8, 900.0 705.3, 1000.0 705.3 C 1100.0 705.3, 1100.0 719.8, 1200.0 719.8 C 1300.0 719.8, 1300.0 729.7, 1400.0 729.7 C 1500.0 729.7, 1500.0 732.2, 1600.0 732.2 L 1600 900 Z" fill="#496653" opacity="0.9" />
+  <path d="M 0 900 L 0 792.5 C 100.0 792.5, 100.0 807.4, 200.0 807.4 C 300.0 807.4, 300.0 814.1, 400.0 814.1 C 500.0 814.1, 500.0 788.7, 600.0 788.7 C 700.0 788.7, 700.0 804.8, 800.0 804.8 C 900.0 804.8, 900.0 813.4, 1000.0 813.4 C 1100.0 813.4, 1100.0 816.9, 1200.0 816.9 C 1300.0 816.9, 1300.0 814.2, 1400.0 814.2 C 1500.0 814.2, 1500.0 805.2, 1600.0 805.2 L 1600 900 Z" fill="#33493D" opacity="1" />
+  <g stroke="#E2D2B2" stroke-width="3" opacity="0.5">
+    <line x1="700" y1="320" x2="620" y2="640" />
+    <line x1="900" y1="320" x2="900" y2="640" />
+    <line x1="1100" y1="320" x2="1180" y2="640" />
+  </g>
+  
+  <rect width="1600" height="900" fill="url(#vignette)" />
+  <rect width="1600" height="900" filter="url(#grain)" />
+</svg>
