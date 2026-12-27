@@ -1,6 +1,6 @@
 # Timeless Wisdom Quotes
 
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![MITNC-1.0 License](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 [![Web App](https://img.shields.io/badge/web-live-brightgreen.svg)](https://timeless-wisdom-quotes.vercel.app)
 
 🇳🇵 Made in Nepal by ViboCoder — Manjay Dongol
@@ -101,7 +101,7 @@ anna-app dev --mock-llm fixtures/replies.jsonl
 │   ├── stillwise/              # Blueprint research and gap analysis
 │   ├── screenshots/            # App-only repository screenshots
 │   └── icon-concepts/          # New Timeless Wisdom Quotes icon assets
-├── LICENSE                     # MIT attribution
+├── LICENSE                     # MITNC-1.0 attribution
 └── README.md
 ```
 
@@ -133,4 +133,4 @@ The Chrome extension saves quotes and history locally with `chrome.storage.local
 
 ## License
 
-[MIT](LICENSE) © 2026 Manjay Dongol (ViboCoder), Nepal 🇳🇵
+[MITNC-1.0](LICENSE) © 2026 Manjay Dongol (ViboCoder), Nepal 🇳🇵
